@@ -5,20 +5,49 @@ const Contact = () => {
   const [form, setForm] = useState({
     name: "",
     email: "",
-    phone: "",
-    message: "",
+    contactNumber: "",
+    description: "",
   });
 
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
-    setTimeout(() => {
-      setLoading(false);
+
+    try {
+      setLoading(true);
+
+      const response = await fetch("http://localhost:5000/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(form),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.message || "Something went wrong");
+      }
+
+      console.log(data);
       setSubmitted(true);
-    }, 1000);
+
+      // Clear the form
+      setForm({
+        name: "",
+        email: "",
+        contactNumber: "",
+        description: "",
+      });
+    } catch (error) {
+      console.error(error);
+      alert(error.message);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -80,8 +109,8 @@ const Contact = () => {
                   Consultation Scheduled!
                 </h3>
                 <p className="text-slate-400 text-sm max-w-sm mx-auto">
-                  Thank you for reaching out to GrowSphere. Our team will review
-                  your business requirements and contact you shortly.
+                  Thank you for reaching out to GrowwSphere. Our team will
+                  review your business requirements and contact you shortly.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -129,9 +158,9 @@ const Contact = () => {
                     <input
                       type="tel"
                       placeholder="+91 XXXXX XXXXX"
-                      value={form.phone}
+                      value={form.contactNumber}
                       onChange={(e) =>
-                        setForm({ ...form, phone: e.target.value })
+                        setForm({ ...form, contactNumber: e.target.value })
                       }
                       className="w-full bg-black/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-white transition"
                     />
@@ -145,9 +174,9 @@ const Contact = () => {
                   <textarea
                     rows={4}
                     placeholder="Tell us about your growth goals, target audience, or current ad spend..."
-                    value={form.message}
+                    value={form.description}
                     onChange={(e) =>
-                      setForm({ ...form, message: e.target.value })
+                      setForm({ ...form, description: e.target.value })
                     }
                     className="w-full bg-black/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-white transition"
                   />
