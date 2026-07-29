@@ -146,10 +146,10 @@ const Services = () => {
                   </ul>
                 </div>
 
-                <div className="mt-8 pt-6 border-t border-white/10 flex items-center justify-between text-xs font-mono text-slate-400">
+                {/* <div className="mt-8 pt-6 border-t border-white/10 flex items-center justify-between text-xs font-mono text-slate-400">
                   <span>0{index + 1}</span>
                   <span className="group-hover:text-white transition">EXPLORE →</span>
-                </div>
+                </div> */}
               </motion.div>
             );
           })}

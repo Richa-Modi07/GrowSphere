@@ -36,13 +36,13 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-6 sm:px-12 flex justify-between items-center">
         
-        {/* Logo: GrowSphere */}
+        {/* Logo: GrowwSphere */}
         <a href="#" className="flex items-center gap-2 group">
           <div className="w-8 h-8 rounded-lg border border-white/20 flex items-center justify-center bg-white/5 group-hover:border-white transition-all">
             <span className="font-heading font-black text-white text-sm">G</span>
           </div>
           <span className="font-heading font-bold text-xl sm:text-2xl tracking-tight text-white group-hover:text-slate-300 transition">
-            GrowSphere
+            GrowwSphere
           </span>
         </a>
 

@@ -6,7 +6,6 @@ const Contact = () => {
     name: "",
     email: "",
     phone: "",
-    businessName: "",
     message: "",
   });
 
@@ -23,11 +22,12 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="relative w-full py-24 lg:py-36 bg-[#0E0E0E] border-t border-white/10 overflow-hidden">
-      
+    <section
+      id="contact"
+      className="relative w-full py-24 lg:py-36 bg-[#0E0E0E] border-t border-white/10 overflow-hidden"
+    >
       <div className="max-w-7xl mx-auto px-6 sm:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
           {/* Left Column: Heading & Text */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -46,7 +46,9 @@ const Contact = () => {
             </h2>
 
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
-              Ready to scale your business with AI-powered marketing and performance-driven growth strategies? Book a free consultation with GrowSphere today.
+              Ready to scale your business with AI-powered marketing and
+              performance-driven growth strategies? Book a free consultation
+              with GrowwSphere today.
             </p>
 
             <div className="pt-8 border-t border-white/10 space-y-4 text-xs font-mono text-slate-400">
@@ -74,9 +76,12 @@ const Contact = () => {
                 <div className="w-16 h-16 rounded-full bg-white text-black font-bold text-3xl flex items-center justify-center mx-auto mb-4">
                   ✓
                 </div>
-                <h3 className="text-2xl font-bold font-heading text-white">Consultation Scheduled!</h3>
+                <h3 className="text-2xl font-bold font-heading text-white">
+                  Consultation Scheduled!
+                </h3>
                 <p className="text-slate-400 text-sm max-w-sm mx-auto">
-                  Thank you for reaching out to GrowSphere. Our team will review your business requirements and contact you shortly.
+                  Thank you for reaching out to GrowSphere. Our team will review
+                  your business requirements and contact you shortly.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -111,7 +116,9 @@ const Contact = () => {
                       required
                       placeholder="hello@company.com"
                       value={form.email}
-                      onChange={(e) => setForm({ ...form, email: e.target.value })}
+                      onChange={(e) =>
+                        setForm({ ...form, email: e.target.value })
+                      }
                       className="w-full bg-black/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-white transition"
                     />
                   </div>
@@ -123,23 +130,12 @@ const Contact = () => {
                       type="tel"
                       placeholder="+91 XXXXX XXXXX"
                       value={form.phone}
-                      onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                      onChange={(e) =>
+                        setForm({ ...form, phone: e.target.value })
+                      }
                       className="w-full bg-black/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-white transition"
                     />
                   </div>
-                </div>
-
-                <div>
-                  <label className="text-xs font-mono uppercase tracking-wider text-slate-300 block mb-2">
-                    Business Name
-                  </label>
-                  <input
-                    type="text"
-                    placeholder="Your Company Name"
-                    value={form.businessName}
-                    onChange={(e) => setForm({ ...form, businessName: e.target.value })}
-                    className="w-full bg-black/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-white transition"
-                  />
                 </div>
 
                 <div>
@@ -150,7 +146,9 @@ const Contact = () => {
                     rows={4}
                     placeholder="Tell us about your growth goals, target audience, or current ad spend..."
                     value={form.message}
-                    onChange={(e) => setForm({ ...form, message: e.target.value })}
+                    onChange={(e) =>
+                      setForm({ ...form, message: e.target.value })
+                    }
                     className="w-full bg-black/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-white transition"
                   />
                 </div>
@@ -165,7 +163,6 @@ const Contact = () => {
               </form>
             )}
           </motion.div>
-
         </div>
       </div>
     </section>

@@ -21,7 +21,8 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-[11px] font-mono font-semibold uppercase tracking-widest text-white/80 bg-white/5 border border-white/10 w-fit mb-6"
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-[11px] font-mono font-semibold uppercase tracking-widest text-white/80 bg-white/5 border
+             border-white/10 w-fit mb-6"
           >
             <span className="w-2 h-2 rounded-full bg-white animate-ping" />
             AI-Driven Growth Engine
@@ -47,7 +48,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="mt-6 text-base sm:text-lg text-slate-400 max-w-2xl font-normal leading-relaxed"
           >
-            GrowSphere helps businesses acquire customers, build powerful brands, automate marketing workflows, and scale revenue using performance marketing, AI, and data-driven growth strategies.
+            GrowwSphere helps businesses acquire customers, build powerful brands, automate marketing workflows, and scale revenue using performance marketing, AI, and data-driven growth strategies.
           </motion.p>
 
           {/* Primary & Secondary Buttons */}
@@ -79,7 +80,7 @@ const Hero = () => {
             className="mt-14 pt-8 border-t border-white/10 grid grid-cols-3 gap-6 max-w-xl"
           >
             <div>
-              <p className="text-3xl sm:text-4xl font-black font-heading text-white">150+</p>
+              <p className="text-3xl sm:text-4xl font-black font-heading text-white">50+</p>
               <p className="text-[11px] font-mono text-slate-400 mt-1 uppercase tracking-wider">Campaigns Delivered</p>
             </div>
             <div>

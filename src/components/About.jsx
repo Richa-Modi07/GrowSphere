@@ -19,7 +19,7 @@ const About = () => {
           className="mb-6"
         >
           <span className="text-xs font-mono uppercase tracking-widest text-slate-400 border border-white/10 px-4 py-1.5 rounded-full bg-black/40">
-            About GrowSphere
+            About GrowwSphere
           </span>
         </motion.div>
 
@@ -47,10 +47,10 @@ const About = () => {
             className="lg:col-span-7 space-y-6 text-slate-300 text-base sm:text-lg leading-relaxed font-normal"
           >
             <p>
-              GrowSphere exists to solve one of the biggest challenges businesses face—predictable customer acquisition.
+              GrowwSphere exists to solve one of the biggest challenges businesses face—predictable customer acquisition.
             </p>
             <p>
-              Instead of operating like a traditional marketing agency, GrowSphere combines performance marketing, branding, creative production, AI-powered automation, and analytics into one integrated growth ecosystem.
+              Instead of operating like a traditional marketing agency, GrowwSphere combines performance marketing, branding, creative production, AI-powered automation, and analytics into one integrated growth ecosystem.
             </p>
             <p>
               Our mission is to help businesses generate measurable ROI, automate repetitive marketing operations, and scale sustainably through intelligent systems.
@@ -61,7 +61,7 @@ const About = () => {
             </blockquote>
 
             <p>
-              Today GrowSphere helps education companies, startups, local businesses, and SMEs build scalable customer acquisition engines powered by creativity, technology, and AI.
+              Today GrowwSphere helps education companies, startups, local businesses, and SMEs build scalable customer acquisition engines powered by creativity, technology, and AI.
             </p>
           </motion.div>
 

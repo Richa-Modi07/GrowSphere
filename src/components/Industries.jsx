@@ -62,7 +62,7 @@ const Industries = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}
                 viewport={{ once: true }}
-                className="glass-luxury glass-luxury-hover p-6 rounded-3xl border border-white/10 flex flex-col justify-between group relative overflow-hidden"
+                className="glass-luxury glass-luxury-hover p-6 rounded-3xl border border-white/10 flex flex-col justify-between group relative overflow-hidden pb-8"
               >
                 {/* Glow ring */}
                 <div className="absolute top-0 right-0 w-24 h-24 bg-white/5 rounded-full blur-xl group-hover:bg-white/10 transition pointer-events-none" />
@@ -79,10 +79,10 @@ const Industries = () => {
                   </p>
                 </div>
 
-                <div className="mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                {/* <div className="mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
                   <span>SCALE NOW</span>
                   <span className="group-hover:text-white transition">→</span>
-                </div>
+                </div> */}
               </motion.div>
             );
           })}

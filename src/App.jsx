@@ -42,7 +42,7 @@ const App = () => {
     <BrowserRouter>
       <div className="relative bg-black text-white min-h-screen selection:bg-white selection:text-black">
         {/* Custom Outlined Ring Cursor */}
-        <Cursor />
+        {/* <Cursor /> */}
 
         {/* Global Noise Overlay */}
         <div className="noise-overlay" />
