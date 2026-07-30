@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
+import logo from "../assets/GrowwSphereLogo.jpeg";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -29,18 +30,17 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
-        scrolled
-          ? "glass-nav-luxury py-4 shadow-2xl"
-          : "bg-transparent py-6"
+        scrolled ? "glass-nav-luxury py-4 shadow-2xl" : "bg-transparent py-6"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 sm:px-12 flex justify-between items-center">
-        
         {/* Logo: GrowwSphere */}
         <a href="#" className="flex items-center gap-2 group">
-          <div className="w-8 h-8 rounded-lg border border-white/20 flex items-center justify-center bg-white/5 group-hover:border-white transition-all">
-            <span className="font-heading font-black text-white text-sm">G</span>
-          </div>
+          <img
+            className="w-8 h-8 rounded-lg border border-white/20"
+            src={logo}
+            alt="logo"
+          />
           <span className="font-heading font-bold text-xl sm:text-2xl tracking-tight text-white group-hover:text-slate-300 transition">
             GrowwSphere
           </span>

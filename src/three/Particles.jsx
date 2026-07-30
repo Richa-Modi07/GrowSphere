@@ -22,7 +22,7 @@ const Particles = ({ count = 350 }) => {
   useFrame((state, delta) => {
     if (pointsRef.current) {
       pointsRef.current.rotation.y += delta * 0.03;
-      pointsRef.current.rotation.x += delta * 0.015;
+      // pointsRef.current.rotation.x += delta * 0.015;
     }
   });
 

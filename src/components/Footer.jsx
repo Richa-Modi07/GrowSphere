@@ -1,6 +1,6 @@
 import React from "react";
 import { FiLinkedin, FiInstagram } from "react-icons/fi";
-
+import logo from "../assets/GrowwSphereLogo.jpeg";
 const Footer = () => {
   const quickLinks = [
     { name: "About", href: "#about" },
@@ -17,11 +17,11 @@ const Footer = () => {
           {/* Logo & Tagline */}
           <div className="md:col-span-5 space-y-4">
             <a href="#" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg border border-white/20 flex items-center justify-center bg-white/5">
-                <span className="font-heading font-black text-white text-sm">
-                  G
-                </span>
-              </div>
+              <img
+                className="w-8 h-8 rounded-lg border border-white/20"
+                src={logo}
+                alt="logo"
+              />
               <span className="font-heading font-bold text-2xl tracking-tight text-white">
                 GrowwSphere
               </span>

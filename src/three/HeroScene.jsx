@@ -1,12 +1,11 @@
 import React, { Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
-import FloatingSphere from "./FloatingSphere";
 import Particles from "./Particles";
 import Lights from "./Lights";
 import CameraRig from "./CameraRig";
 import Loader from "../components/Loader";
-
+import FloatingGLogo from "./FloatingGLogo";
 const HeroScene = () => {
   return (
     <div className="w-full h-full relative">
@@ -17,16 +16,16 @@ const HeroScene = () => {
         <Suspense fallback={<Loader />}>
           <Lights />
           <Particles count={400} />
-          <FloatingSphere />
-          <CameraRig />
-          <OrbitControls
+          <FloatingGLogo />
+          {/* <CameraRig /> */}
+          {/* <OrbitControls
             enableZoom={false}
             enablePan={false}
             autoRotate
             autoRotateSpeed={0.8}
             maxPolarAngle={Math.PI / 1.8}
             minPolarAngle={Math.PI / 2.2}
-          />
+          /> */}
         </Suspense>
       </Canvas>
 
