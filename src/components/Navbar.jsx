@@ -42,7 +42,7 @@ const Navbar = () => {
             alt="logo"
           />
           <span className="font-heading font-bold text-xl sm:text-2xl tracking-tight text-white group-hover:text-slate-300 transition">
-            GrowwSphere
+            GrowwSphere®
           </span>
         </a>
 

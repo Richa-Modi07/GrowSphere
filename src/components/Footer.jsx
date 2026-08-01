@@ -23,7 +23,7 @@ const Footer = () => {
                 alt="logo"
               />
               <span className="font-heading font-bold text-2xl tracking-tight text-white">
-                GrowwSphere
+                GrowwSphere®
               </span>
             </a>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm font-normal">

@@ -35,9 +35,9 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-4xl sm:text-6xl lg:text-7xl font-black text-white leading-[1.05] tracking-tight font-heading max-w-4xl"
           >
-            Scale Faster with <br />
+            
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-slate-400">
-              AI-Powered Growth Systems
+              We Guide You Grow
             </span>
           </motion.h1>
 

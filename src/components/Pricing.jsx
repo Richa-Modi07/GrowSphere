@@ -1,16 +1,16 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { FiCheck } from "react-icons/fi";
-import {
-  Camera,
-  Drone,
-  PenTool,
-  Palette,
-  Globe,
-  Store,
-  Infinity,
-  BadgeDollarSign,
-} from "lucide-react";
+// import {
+//   Camera,
+//   Drone,
+//   PenTool,
+//   Palette,
+//   Globe,
+//   Store,
+//   Infinity,
+//   BadgeDollarSign,
+// } from "lucide-react";
 
 const pricingPlans = [
   {
@@ -31,30 +31,30 @@ const pricingPlans = [
     ],
     cta: "Get Started",
   },
-  {
-    name: "Growth Plus",
-    subtitle: "For businesses looking for consistent growth.",
-    price: "₹15,000",
-    highlight: false,
-    includesHighlight: "Everything in Starter Growth + ",
-    includes: [
-      "12 Social Media Posts",
-      "8 Reels",
-      "Advanced Video Editing",
-      "Professional Thumbnail Designs",
-      "Google Business Profile Management",
-      "Story Designs (10/month)",
-      "Competitor Analysis",
-      "Monthly Strategy Meeting",
-    ],
-    cta: "Get Started",
-  },
+  // {
+  //   name: "Growth Plus",
+  //   subtitle: "For businesses looking for consistent growth.",
+  //   price: "₹15,000",
+  //   highlight: false,
+  //   includesHighlight: "Everything in Starter Growth + ",
+  //   includes: [
+  //     "12 Social Media Posts",
+  //     "8 Reels",
+  //     "Advanced Video Editing",
+  //     "Professional Thumbnail Designs",
+  //     "Google Business Profile Management",
+  //     "Story Designs (10/month)",
+  //     "Competitor Analysis",
+  //     "Monthly Strategy Meeting",
+  //   ],
+  //   cta: "Get Started",
+  // },
   {
     name: "Business Growth",
     subtitle: "Ideal for brands serious about scaling.",
     price: "₹20,000",
     highlight: true,
-    includesHighlight: "Everything in Growth Plus + ",
+    // includesHighlight: "Everything in Growth Plus + ",
     includes: [
       "16 Social Media Posts",
       "12 Reels",
@@ -68,31 +68,31 @@ const pricingPlans = [
     ],
     cta: "Get Started",
   },
-  {
-    name: "Premium Scale",
-    subtitle: "For established businesses.",
-    price: "₹25,000",
-    highlight: false,
-    includesHighlight: "Everything in Business Growth + ",
-    includes: [
-      "unlimited Stories",
-      "16+ Premium Reels",
-      "Advanced Motion Graphics",
-      "Youtube Thumbnail Design",
-      "Landing Page Consultation",
-      "Monthly Marketing Strategy",
-      "AI Content Automation",
-      "Google Business SEO",
-      "Dedicated Account Manager",
-    ],
-    cta: "Get Started",
-  },
+  // {
+  //   name: "Premium Scale",
+  //   subtitle: "For established businesses.",
+  //   price: "₹25,000",
+  //   highlight: false,
+  //   includesHighlight: "Everything in Business Growth + ",
+  //   includes: [
+  //     "unlimited Stories",
+  //     "16+ Premium Reels",
+  //     "Advanced Motion Graphics",
+  //     "Youtube Thumbnail Design",
+  //     "Landing Page Consultation",
+  //     "Monthly Marketing Strategy",
+  //     "AI Content Automation",
+  //     "Google Business SEO",
+  //     "Dedicated Account Manager",
+  //   ],
+  //   cta: "Get Started",
+  // },
   {
     name: "Elite Performance",
     subtitle: "Complete growth partner for your business.",
     price: "₹30,000",
     highlight: false,
-    includesHighlight: "Everything in Premium Scale + ",
+    // includesHighlight: "Everything in Premium Scale + ",
     includes: [
       "20+ Premium Reels",
       "20 Social Media Posts",
@@ -110,51 +110,51 @@ const pricingPlans = [
   },
 ];
 
-const addons = [
-  {
-    icon: Camera,
-    title: "Professional Brand Shoot",
-    price: "₹3,000",
-    suffix: "/ Shoot",
-  },
-  {
-    icon: Drone,
-    title: "Drone Shoot",
-    price: "₹4,000",
-    suffix: "/ Shoot",
-  },
-  {
-    icon: PenTool,
-    title: "Logo Design",
-    price: "₹5,000",
-  },
-  {
-    icon: Palette,
-    title: "Brand Identity Kit",
-    price: "₹8,000",
-  },
-  {
-    icon: Globe,
-    title: "Website Design",
-    price: "₹15,000",
-    suffix: "Starting",
-  },
-  {
-    icon: Store,
-    title: "Google Business Setup",
-    price: "₹2,500",
-  },
-  {
-    icon: Infinity,
-    title: "Meta Ads Setup",
-    price: "₹3,000",
-  },
-  {
-    icon: BadgeDollarSign,
-    title: "Google Ads Setup",
-    price: "₹3,500",
-  },
-];
+// const addons = [
+//   {
+//     icon: Camera,
+//     title: "Professional Brand Shoot",
+//     price: "₹3,000",
+//     suffix: "/ Shoot",
+//   },
+//   {
+//     icon: Drone,
+//     title: "Drone Shoot",
+//     price: "₹4,000",
+//     suffix: "/ Shoot",
+//   },
+//   {
+//     icon: PenTool,
+//     title: "Logo Design",
+//     price: "₹5,000",
+//   },
+//   {
+//     icon: Palette,
+//     title: "Brand Identity Kit",
+//     price: "₹8,000",
+//   },
+//   {
+//     icon: Globe,
+//     title: "Website Design",
+//     price: "₹15,000",
+//     suffix: "Starting",
+//   },
+//   {
+//     icon: Store,
+//     title: "Google Business Setup",
+//     price: "₹2,500",
+//   },
+//   {
+//     icon: Infinity,
+//     title: "Meta Ads Setup",
+//     price: "₹3,000",
+//   },
+//   {
+//     icon: BadgeDollarSign,
+//     title: "Google Ads Setup",
+//     price: "₹3,500",
+//   },
+// ];
 
 const Pricing = () => {
   return (
@@ -256,7 +256,7 @@ const Pricing = () => {
             </motion.div>
           ))}
 
-          <motion.div
+          {/* <motion.div
             key="Add-ons"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -268,7 +268,6 @@ const Pricing = () => {
               Add-ons
             </h3>
 
-            {/* List */}
             <div className="mb-8 divide-y divide-white/10">
               {addons.map(({ icon: Icon, title, price, suffix }, index) => (
                 <div
@@ -304,7 +303,7 @@ const Pricing = () => {
             >
               Customise
             </a>
-          </motion.div>
+          </motion.div>*/}
         </div>
 
         {/* Text Below Pricing */}
